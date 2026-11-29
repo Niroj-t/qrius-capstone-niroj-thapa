@@ -69,8 +69,8 @@ export class ApiClient {
   }
 
   seedToken(role: SeedRole): string {
-  return this.seeds[role].token;
-}
+    return this.seeds[role].token;
+  }
 
   async registerUser(
     role: 'jobseeker' | 'employer' = 'jobseeker',
@@ -83,8 +83,9 @@ export class ApiClient {
     return { ...payload, id: body.user.id, token: body.token };
   }
 
-  async createJob(overrides: Partial<NewJob> = {}, role: SeedRole = 'employer'): Promise<JobDto> {
-    const res = await this.post('/jobs', { role, data: makeJob(overrides) });
+  async createJob(overrides: Partial<NewJob> = {}, owner: SeedRole | { token: string } = 'employer'): Promise<JobDto> {
+    const auth = typeof owner === 'string' ? { role: owner } : { token: owner.token };
+    const res = await this.post('/jobs', { ...auth, data: makeJob(overrides) });
     expect(res.status(), 'create job helper').toBe(201);
     return (await json<{ job: JobDto }>(res)).job;
   }
