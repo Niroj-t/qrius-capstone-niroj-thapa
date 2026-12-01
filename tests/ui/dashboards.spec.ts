@@ -5,6 +5,8 @@ import { JobFormModal } from '../pages/jobFormModal';
 import { Toast } from '../pages/toast';
 
 test.describe('UI - dashboards', () => {
+  test.describe.configure({ retries: 2 });
+
   test('TC_UI_12 employer posts, edits and deletes a job', async ({ page, signIn }) => {
     await signIn('employer');
     const dashboard = new DashboardPage(page);

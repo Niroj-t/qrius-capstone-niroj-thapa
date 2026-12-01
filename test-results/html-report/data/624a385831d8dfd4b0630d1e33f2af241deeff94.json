@@ -1,0 +1,159 @@
+{
+    "metrics": {
+        "http_req_tls_handshaking": {
+            "p(95)": 0,
+            "p(99)": 0,
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0
+        },
+        "http_req_connecting": {
+            "min": 0,
+            "med": 0,
+            "max": 6.3315,
+            "p(90)": 0.10266000000000146,
+            "p(95)": 2.0368,
+            "p(99)": 5.719391999999997,
+            "avg": 0.330232
+        },
+        "http_req_duration": {
+            "p(95)": 211.87300499999992,
+            "p(99)": 288.29421299999996,
+            "avg": 136.76512800000003,
+            "min": 79.0771,
+            "med": 122.9701,
+            "max": 302.4583,
+            "p(90)": 185.0413,
+            "thresholds": {
+                "p(95)<1000": false
+            }
+        },
+        "http_req_waiting": {
+            "avg": 133.35577199999997,
+            "min": 79.0771,
+            "med": 122.8355,
+            "max": 273.552,
+            "p(90)": 181.83045,
+            "p(95)": 192.91078499999998,
+            "p(99)": 249.0872799999999
+        },
+        "http_req_blocked": {
+            "max": 37.1355,
+            "p(90)": 0.6100800000000006,
+            "p(95)": 2.0368,
+            "p(99)": 22.04153999999994,
+            "avg": 0.9825720000000001,
+            "min": 0,
+            "med": 0
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 50,
+            "thresholds": {
+                "rate<0.05": false
+            },
+            "value": 0
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(90)": 185.0413,
+            "p(95)": 211.87300499999992,
+            "p(99)": 288.29421299999996,
+            "avg": 136.76512800000003,
+            "min": 79.0771,
+            "med": 122.9701,
+            "max": 302.4583
+        },
+        "http_req_receiving": {
+            "p(90)": 1.0028899999999998,
+            "p(95)": 1.2909999999999986,
+            "p(99)": 3.9385369999999913,
+            "avg": 0.37937000000000004,
+            "min": 0,
+            "med": 0,
+            "max": 6.2605
+        },
+        "vus_max": {
+            "min": 5,
+            "max": 5,
+            "value": 5
+        },
+        "vus": {
+            "max": 5,
+            "value": 1,
+            "min": 1
+        },
+        "checks": {
+            "passes": 150,
+            "fails": 0,
+            "thresholds": {
+                "rate>0.99": false
+            },
+            "value": 1
+        },
+        "data_sent": {
+            "count": 9200,
+            "rate": 356.81870065090715
+        },
+        "data_received": {
+            "rate": 1175.1746336654876,
+            "count": 30300
+        },
+        "http_req_sending": {
+            "min": 0,
+            "med": 0,
+            "max": 148.153,
+            "p(90)": 0.5184099999999999,
+            "p(95)": 0.6487149999999999,
+            "p(99)": 76.05572299999969,
+            "avg": 3.0299859999999996
+        },
+        "iterations": {
+            "rate": 1.93923206875493,
+            "count": 50
+        },
+        "iteration_duration": {
+            "avg": 2147.8692459999997,
+            "min": 2086.3737,
+            "med": 2133.49005,
+            "max": 2317.0533,
+            "p(90)": 2199.09073,
+            "p(95)": 2227.897855,
+            "p(99)": 2312.100086
+        },
+        "http_reqs": {
+            "count": 50,
+            "rate": 1.93923206875493
+        }
+    },
+    "root_group": {
+        "groups": {},
+        "checks": {
+            "status is 200": {
+                "id": "6210a8cd14cd70477eba5c5e4cb3fb5f",
+                "passes": 50,
+                "fails": 0,
+                "name": "status is 200",
+                "path": "::status is 200"
+            },
+            "response time under 1s": {
+                "path": "::response time under 1s",
+                "id": "4153810058a3323742e2027ccc54ced8",
+                "passes": 50,
+                "fails": 0,
+                "name": "response time under 1s"
+            },
+            "has a token": {
+                "id": "a6be88c60639c81069bb049e7447f129",
+                "passes": 50,
+                "fails": 0,
+                "name": "has a token",
+                "path": "::has a token"
+            }
+        },
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e"
+    }
+}
